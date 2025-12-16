@@ -1,0 +1,52 @@
+1. List Docker images
+
+    docker images
+
+2. List running containers (add -a to show stopped containers too)
+
+    docker ps
+    docker ps -a
+
+3. Pull an image from a registry
+
+    docker pull <image_name>
+
+4. Run a container with an interactive shell
+
+    docker run -it --name <container_name> <image_name> /bin/bash
+
+5. Start and stop containers
+
+    docker start <container_name>
+    docker stop <container_name>
+
+6. Remove containers and images
+
+    docker rm <container_name>
+    docker rmi <image_name>
+
+7. View container logs (follow with -f to stream)
+
+    docker logs <container_name>
+    docker logs -f <container_name>
+
+8. Execute a command in a running container
+
+    docker exec -it <container_name> <command>
+
+9. Inspect container or image details
+
+    docker inspect <container_or_image_name>
+
+10. Copy files between host and container
+
+    docker cp <container_name>:<path_in_container> <path_on_host>
+    docker cp <path_on_host> <container_name>:<path_in_container>
+
+11. Build an image from a Dockerfile
+
+    docker build -t <image_name>:<tag> <path_to_dockerfile>
+
+12. Clean up unused data (dangling images, stopped containers, unused networks)
+
+    docker system prune
